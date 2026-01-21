@@ -1,12 +1,12 @@
 <?php
 /**
  * Plugin Name: BTCPay Donation IPN
- * Plugin URI: https://github.com/bpinorge/btcpay-donation-ipn
+ * Plugin URI: https://github.com/schjonhaug/btcpay-donation-ipn
  * Description: Receives BTCPay Server Pay Button IPN webhooks and creates WooCommerce donation orders compatible with wc-donation-platform.
  * Version: 1.0.0
  * Requires at least: 5.8
  * Requires PHP: 7.4
- * Author: BPI Norge
+ * Author: Andreas Schjønhaug
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: btcpay-donation-ipn
